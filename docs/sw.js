@@ -1,9 +1,9 @@
 // Shell only. GSI tiles and all third-party requests are deliberately excluded.
 // Cache belongs to this URL scope. Cache cleanup never touches IndexedDB.
 const CACHE_PREFIX = `my-mountain-shell:${self.registration.scope}:`;
-const CACHE = `${CACHE_PREFIX}p03-d99c221e868d`;
+const CACHE = `${CACHE_PREFIX}p03-65baa522d799`;
 // Build replaces this list with every hashed app asset, including the bundled catalog.
-const PRECACHE = ["./","./index.html","./manifest.webmanifest","./privacy.html","./icons/icon-192.png","./icons/icon-512.png","./icons/apple-touch-icon.png","./assets/index-DrvBYhTt.css","./assets/index-C5yaJ9Bc.js"];
+const PRECACHE = ["./","./index.html","./manifest.webmanifest","./privacy.html","./icons/icon-192.png","./icons/icon-512.png","./icons/apple-touch-icon.png","./assets/index-DrvBYhTt.css","./assets/index-7qc6oY6B.js"];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(PRECACHE)));
 });
