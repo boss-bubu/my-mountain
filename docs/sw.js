@@ -1,9 +1,14 @@
 // Shell only. GSI tiles and all third-party requests are deliberately excluded.
 // Cache belongs to this URL scope. Cache cleanup never touches IndexedDB.
 const CACHE_PREFIX = `my-mountain-shell:${self.registration.scope}:`;
-const CACHE = `${CACHE_PREFIX}p02-1`;
+const CACHE = `${CACHE_PREFIX}p03-d99c221e868d`;
+// Build replaces this list with every hashed app asset, including the bundled catalog.
+const PRECACHE = ["./","./index.html","./manifest.webmanifest","./privacy.html","./icons/icon-192.png","./icons/icon-512.png","./icons/apple-touch-icon.png","./assets/index-DrvBYhTt.css","./assets/index-C5yaJ9Bc.js"];
 self.addEventListener('install', event => {
-  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(['./', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png'])));
+  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(PRECACHE)));
+});
+self.addEventListener('message', event => {
+  if(event.data?.type === 'MY_MOUNTAIN_STATUS') event.waitUntil(caches.open(CACHE).then(cache => Promise.all(PRECACHE.map(url=>cache.match(url)))).then(files=>event.source?.postMessage({type:files.every(Boolean)?'MY_MOUNTAIN_OFFLINE_READY':'MY_MOUNTAIN_CACHE_MISSING'})).catch(()=>event.source?.postMessage({type:'MY_MOUNTAIN_CACHE_MISSING'})));
 });
 self.addEventListener('activate', event => {
   // No skipWaiting: keep an open app on its current worker until it is closed.
