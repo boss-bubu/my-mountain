@@ -118,3 +118,14 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+Photo attribution - P06 information enrichment
+Title: Summit of Mount Takao (10602531373)
+Creator: Guilhem Vellut
+Original photograph: 2013-10-29 (historical image, not current trail conditions)
+Source: https://commons.wikimedia.org/wiki/File:Summit_of_Mount_Takao_(10602531373).jpg
+License: Creative Commons Attribution 2.0
+License URL: https://creativecommons.org/licenses/by/2.0/
+Asset: photos/takao-summit-guilhem-vellut.jpg
+A reduced-size image supplied by Wikimedia Commons is used. The image file is not otherwise edited; CSS may crop its visible area to fit the card. No endorsement is implied.
+
