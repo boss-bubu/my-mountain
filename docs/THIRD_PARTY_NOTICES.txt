@@ -161,3 +161,5 @@ https://download.geofabrik.de/asia/japan.html
 
 
 Ver.0.7.0 terrain: GSI DEM10B PNG elevation tiles processed and downsampled by MY MOUNTAIN. https://maps.gsi.go.jp/development/ichiran.html#dem ; https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html (PDL1.0). Original URLs, acquisition time and SHA256 in data/tsukuba-dem.json. Route coordinates are unchanged OpenStreetMap ODbL data; separate distribution: data/kanto-osm.geojson. No land-cover interpretation or measured underground structure.
+
+Ver.0.8.0: expanded Tsukuba DEM bounds, 129 x 129 height samples, rendered with a 129 x 129 display mesh, with 100 m reference elevation contours derived from the same observed heights. Six cached GSI source tiles; no new trail lines. Ibaraki official course-guide PDF is an external whole-map link only, not reproduced or cached.
