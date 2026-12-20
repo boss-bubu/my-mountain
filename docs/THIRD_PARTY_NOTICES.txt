@@ -152,3 +152,9 @@ https://opendatacommons.org/licenses/odbl/1-0/
 公式資料はコース名・起終点・経由地の照合に使用し、座標原本ではありません。
 OSMデータはコミュニティの地図情報です。現地測量・現在の通行確認ではありません。
 未登録区間は補間していません。駐車場ポリゴンを入口の点座標へ変換していません。
+
+P06 Ver.0.6.4 追加座標（2026-12-20確認）
+Geofabrikの関東・中部地域別OSM配布データから採用部分のみ抽出。
+https://download.geofabrik.de/asia/japan.html
+© OpenStreetMap contributors / ODbL-1.0。上記の座標データ条件と配布先を継承。
+追加線も一部区間であり、現地測量・通行可否を保証するものではありません。
