@@ -128,4 +128,27 @@ License: Creative Commons Attribution 2.0
 License URL: https://creativecommons.org/licenses/by/2.0/
 Asset: photos/takao-summit-guilhem-vellut.jpg
 A reduced-size image supplied by Wikimedia Commons is used. The image file is not otherwise edited; CSS may crop its visible area to fit the card. No endorsement is implied.
+P06 Ver.0.6.2 追加案内図（2026-12-19確認）
 
+出典：環境省「国立公園に、行ってみよう！」日光国立公園
+那須連山縦走（茶臼岳・朝日岳・三本槍岳）コース
+https://www.env.go.jp/nature/nationalparks/list/nikko/course/01/
+那須岳登山（ロープウェイ）コース
+https://www.env.go.jp/nature/nationalparks/list/nikko/course/02/
+案内図PNG2点を無改変で同梱。適用規約：公共データ利用規約（第1.0版）PDL1.0。
+https://www.env.go.jp/nature/nationalparks/terms/
+環境省が本アプリを作成・推奨していることを意味しません。
+模式図であり、GPS経路や現在の通行可能性を示すものではありません。
+その他の公式案内図は原資料へのリンクのみで、画像・PDFを同梱していません。
+
+
+P06 Ver.0.6.3 座標データ（2026-12-19確認）
+経路・地点：© OpenStreetMap contributors
+https://www.openstreetmap.org/copyright
+座標データのライセンス：Open Data Commons Open Database License (ODbL) 1.0
+https://opendatacommons.org/licenses/odbl/1-0/
+出典上で連続する線分を選択し、コースIDに関連付けてGeoJSONへ変換。
+独立した抽出・変換データベースは data/kanto-osm.geojson として同梱・提供。
+公式資料はコース名・起終点・経由地の照合に使用し、座標原本ではありません。
+OSMデータはコミュニティの地図情報です。現地測量・現在の通行確認ではありません。
+未登録区間は補間していません。駐車場ポリゴンを入口の点座標へ変換していません。
