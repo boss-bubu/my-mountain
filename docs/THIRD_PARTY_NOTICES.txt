@@ -158,3 +158,6 @@ Geofabrikの関東・中部地域別OSM配布データから採用部分のみ�
 https://download.geofabrik.de/asia/japan.html
 © OpenStreetMap contributors / ODbL-1.0。上記の座標データ条件と配布先を継承。
 追加線も一部区間であり、現地測量・通行可否を保証するものではありません。
+
+
+Ver.0.7.0 terrain: GSI DEM10B PNG elevation tiles processed and downsampled by MY MOUNTAIN. https://maps.gsi.go.jp/development/ichiran.html#dem ; https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html (PDL1.0). Original URLs, acquisition time and SHA256 in data/tsukuba-dem.json. Route coordinates are unchanged OpenStreetMap ODbL data; separate distribution: data/kanto-osm.geojson. No land-cover interpretation or measured underground structure.
